@@ -1,0 +1,22 @@
+[*]
+[*] GTKWave Analyzer v3.3.98 (w)1999-2019 BSI
+[*] Tue Nov 18 07:10:59 2025
+[*]
+[dumpfile] "C:\Users\Joshua\Desktop\verilog\andgate\sim\andGate.vcd"
+[dumpfile_mtime] "Tue Nov 18 06:33:33 2025"
+[dumpfile_size] 346
+[savefile] "C:\Users\Joshua\Desktop\verilog\andgate\sim\andGate.sav.gtkw"
+[timestart] 0
+[size] 1366 745
+[pos] -87 -87
+*0.000000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 197
+[signals_width] 78
+[sst_expanded] 1
+[sst_vpaned_height] 204
+@28
+and_tb.uut.a
+and_tb.uut.b
+and_tb.uut.c
+[pattern_trace] 1
+[pattern_trace] 0
